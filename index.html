@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ceb">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Monthsary, Aijane 💜</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--           PAGE 1: LOADING HEART             -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="page1" class="page active">
+    <div class="page1-bg"></div>
+    <div class="loading-container">
+      <div class="big-heart-loader">
+        <div class="heart-pulse">❤️</div>
+        <div class="loading-rings">
+          <div class="ring r1"></div>
+          <div class="ring r2"></div>
+          <div class="ring r3"></div>
+        </div>
+      </div>
+      <p class="loading-text">Loading something special for you...</p>
+      <div class="loading-bar-wrap"><div class="loading-bar"></div></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--       PAGE 2: ENVELOPE / LOVE NOTE          -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="page2" class="page">
+    <div class="stars-bg"></div>
+    <div class="floating-emojis" id="floatingEmojis"></div>
+
+    <div class="page2-content">
+      <h1 class="title-glow">💜 For My Love 💚</h1>
+
+      <!-- ENVELOPE CARD -->
+      <div class="envelope-wrapper" id="envelopeWrapper">
+
+        <!-- Envelope closed state -->
+        <div class="envelope" id="envelope">
+          <div class="env-back"></div>
+          <div class="env-flap" id="envFlap"></div>
+          <div class="env-left"></div>
+          <div class="env-right"></div>
+          <div class="env-front"></div>
+          <div class="env-hearts" id="envHearts"></div>
+        </div>
+
+        <!-- Letter inside -->
+        <div class="letter" id="letter">
+          <div class="letter-inner">
+            <p class="letter-to">To: Aijane Batisting 💜</p>
+            <h2 class="letter-greeting">Happy Monthsary po Love! 🌸</h2>
+            <p class="letter-body">
+             You make my world brighter.<br/>
+             Being with you makes me truly happy..<br/>
+             I love you, always love. 💜💚
+            </p>
+            <p class="letter-sign">— Dennis 💚</p>
+          </div>
+        </div>
+
+      </div><!-- end envelope-wrapper -->
+
+      <!-- Buttons -->
+      <div class="env-buttons">
+        <button class="btn-open" id="btnOpen" onclick="openEnvelope()">OPEN 💌</button>
+        <button class="btn-close" id="btnClose" onclick="closeEnvelope()" style="display:none">CLOSE ✖</button>
+      </div>
+
+      <!-- Love question -->
+      <div class="love-question" id="loveQuestion">
+        <p class="q-text">Do you love me? 💜</p>
+        <button class="btn-love" onclick="goToPage(3)">Click this po love 💚✨</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--         PAGE 3: OUR MOMENTS / GALLERY       -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="page3" class="page">
+    <div class="stars-bg"></div>
+
+    <div class="page3-content">
+      <h1 class="section-title">Our Moments 🌸</h1>
+
+      <!-- PHOTO GALLERY -->
+      <div class="gallery-grid">
+        <div class="gallery-card">
+          <div class="photo-frame">
+            <!-- 📷 Ibutang diri ang photo1.jpg -->
+            <img src="bagay.jpg" alt="Us" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="photo-placeholder">📷<br/>photo1.jpg</div>
+          </div>
+          <p class="photo-label">Us 💜</p>
+        </div>
+        <div class="gallery-card">
+          <div class="photo-frame">
+            <!-- 📷 Ibutang diri ang photo2.jpg -->
+            <img src="lover.jpg" alt="Together" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="photo-placeholder">📷<br/>photo2.jpg</div>
+          </div>
+          <p class="photo-label">Together 💚</p>
+        </div>
+        <div class="gallery-card">
+          <div class="photo-frame">
+            <!-- 📷 Ibutang diri ang photo3.jpg -->
+            <img src="batak boss.jpeg" alt="Always" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="photo-placeholder">📷<br/>photo3.jpg</div>
+          </div>
+          <p class="photo-label">Always 🌸</p>
+        </div>
+        <div class="gallery-card">
+          <div class="photo-frame">
+            <!-- 📷 Ibutang diri ang photo4.jpg -->
+            <img src="niceni (2).jpg" alt="My Love" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="photo-placeholder">📷<br/>photo4.jpg</div>
+          </div>
+          <p class="photo-label">My Love 🌹</p>
+        </div>
+        <div class="gallery-card">
+          <div class="photo-frame">
+            <!-- 📷 Ibutang diri ang photo5.jpg -->
+            <img src="cutekayka love.jpg" alt="Cherished" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="photo-placeholder">📷<br/>photo5.jpg</div>
+          </div>
+          <p class="photo-label">Cherished 🤍</p>
+        </div>
+        <div class="gallery-card">
+          <div class="photo-frame">
+            <!-- 📷 Ibutang diri ang photo6.jpg -->
+            <img src="away rata unya.jpg" alt="Forever" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="photo-placeholder">📷<br/>photo6.jpg</div>
+          </div>
+          <p class="photo-label">Forever 💜💚</p>
+        </div>
+        <div class="gallery-card">
+          <div class="photo-frame">
+            <!-- 📷 Ibutang diri ang photo6.jpg -->
+            <img src="nicepud.jpg" alt="Forever" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="photo-placeholder">📷<br/>photo6.jpg</div>
+          </div>
+          <p class="photo-label">Go ra bisag maldita 💜💚</p>
+        </div>
+        <div class="gallery-card">
+          <div class="photo-frame">
+            <!-- 📷 Ibutang diri ang photo6.jpg -->
+            <img src="ikaduha.jpg" alt="Forever" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="photo-placeholder">📷<br/>photo6.jpg</div>
+          </div>
+          <p class="photo-label">padayon rata permi sa atong away dae nuh💜💚</p>
+        </div>
+        <div class="gallery-card">
+          <div class="photo-frame">
+            <!-- 📷 Ibutang diri ang photo6.jpg -->
+            <img src="cute.jpg" alt="Forever" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="photo-placeholder">📷<br/>photo6.jpg</div>
+          </div>
+          <p class="photo-label">loveyou always naa rako deri permi,<br>bisag saputon ko 💜💚</p>
+        </div>
+      </div>
+
+      <!-- LOVE MESSAGE CARD -->
+      <div class="love-message-card neon-border">
+        <p class="love-msg">
+          💜🌸💚<br/><br/>
+         Every day we spend together, my love for you grows deeper.
+         I can’t imagine my life without you.
+          You are my light in the darkness, my smile every morning, and my reason to keep going. still the one rata permi bisag unsa mahitbo nga away, padayon rata permi, maka survive rata sa tanan. 💜<br/><br/>
+         Since February 26, 2025, my heart has been yours.
+         With every monthsary, I grow more thankful that you became part of my life.
+          I love you, Aijane Batisting.  🌸💚<br/><br/>
+         Until the very end, it will always be you. 🌿💜<br/><br/>
+          <em>Forever yours, Dennis 💚</em>
+        </p>
+      </div>
+
+      <!-- OUR STORY TIMELINE -->
+      <h2 class="section-title" style="margin-top:2.5rem;">Our Story 🌿</h2>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <h3>February 26, 2025</h3>
+            <p>It all began the day we became a couple. The beginning of us..💜</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <h3>1st Monthsary</h3>
+            <p>One month of laughter, sweetness, and love. Our first month together..🌸</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <h3>Now — 14 Months 🌹</h3>
+            <p>14 months and still going strong. My love for you has only grown deeper..🌿</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <h3>Forever... 🤍</h3>
+            <p>Our story has no ending just us, together.💜</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="story-footer">
+        💜💚 Dennis 💜 Aijane 💜💚🌸🌿💜💚🌸🌿<br/>
+        Since February 26, 2025 · Forever &amp; Always
+      </div>
+
+      <button class="btn-next">
+        <a href="flowers.html">🌸 I have something special for you. click this, love. 🌸</a>
+      </button>
+    </div>
+  </div>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
